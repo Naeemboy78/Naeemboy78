@@ -31,6 +31,9 @@ Currently pursuing **B.Sc. Honours in Mathematics** (Final Year Student) at **Na
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://shafiur-naeem.pages.dev/projects/clouva/">
+        <img src="./clouva-preview.png" alt="Clouva — Android Cloud Backup Application" width="100%" />
+      </a>
       <h4>Clouva — Android Cloud Backup</h4>
       <p>
         A native Android application focused on personal file backup and management using your own Telegram account via official Android <strong>TDLib</strong>.
@@ -43,10 +46,14 @@ Currently pursuing **B.Sc. Honours in Mathematics** (Final Year Student) at **Na
       </p>
       <p>
         <a href="https://shafiur-naeem.pages.dev/projects/clouva/"><strong>Explore Clouva →</strong></a> &nbsp;·&nbsp;
-        <a href="https://github.com/Naeemboy78/clouva-releases/releases/tag/v1.0.0">v1.0.0 Release</a>
+        <a href="https://github.com/Naeemboy78/clouva-releases">GitHub Releases</a> &nbsp;·&nbsp;
+        <a href="https://github.com/Naeemboy78/clouva-releases/releases/tag/v1.0.0">v1.0.0 APK</a>
       </p>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/Naeemboy78/jobmama">
+        <img src="./jobmama-preview.png" alt="JobMama — Bangladesh Job Discovery & Preparation Platform" width="100%" />
+      </a>
       <h4>JobMama — Bangladesh Job Platform</h4>
       <p>
         A Bangladesh-focused job discovery and exam preparation platform delivered as an installable <strong>Progressive Web App (PWA)</strong>.
@@ -58,8 +65,9 @@ Currently pursuing **B.Sc. Honours in Mathematics** (Final Year Student) at **Na
         <code>React</code> <code>TypeScript</code> <code>Vite</code> <code>Cloudflare Workers</code> <code>Cloudflare D1</code> <code>PWA</code>
       </p>
       <p>
-        <a href="https://jobmama.pages.dev"><strong>Visit JobMama →</strong></a> &nbsp;·&nbsp;
-        <a href="https://shafiur-naeem.pages.dev/projects/jobmama/">Project Overview</a>
+        <a href="https://github.com/Naeemboy78/jobmama"><strong>GitHub Repository →</strong></a> &nbsp;·&nbsp;
+        <a href="https://jobmama.pages.dev">Live Website</a> &nbsp;·&nbsp;
+        <a href="https://shafiur-naeem.pages.dev/projects/jobmama/">Overview</a>
       </p>
     </td>
   </tr>
